@@ -1,11 +1,12 @@
 from pathlib import Path
+
 import pandas as pd
 
 # 1. 讀取檔案
 ROOT = Path(__file__).resolve().parents[2]
 games_path = ROOT / "data" / "processed" / "games.csv"
 groups_path = ROOT / "results" / "clustering" / "groups.csv"
-out_dir = ROOT / "results" / "rules"
+out_dir = ROOT / "results" / "weka" / "rules"
 out_dir.mkdir(parents=True, exist_ok=True)
 
 games = pd.read_csv(games_path)

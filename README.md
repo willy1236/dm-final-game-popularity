@@ -75,8 +75,8 @@ flowchart TD
 | `scripts/03_transformation/` | 轉換：合併資料、產生分析用的欄位 |
 | `scripts/04_mining/` | 探勘：描述分析、分群、關聯規則、分類與預測模型 |
 | `scripts/05_evaluation/` | 評估與呈現：跨方法對照、畫圖 |
-| `results/` | 產出的圖表與分析結果 |
-| `docs/` | 書面報告的素材 |
+| `results/` | 產出的圖表與分析結果，Weka 對照實驗在 `results/weka/` |
+| `docs/` | 分析文件、書面報告的素材 |
 | `data/raw/` | 原始資料，由程式抓到本機，不進 git |
 | `data/processed/` | 清理、合併後的分析用資料，不進 git |
 
@@ -134,3 +134,8 @@ IGDB 每次都抓最新內容，筆數可能與表中不同。要讓全組的結
 - [評估與結論](docs/analysis.md#評估與結論)
 - [方法對照表](docs/analysis.md#方法對照表)
 - [提案對照表](docs/analysis.md#提案對照表)
+
+其他成果：
+
+- [Weka 對照實驗](results/weka/README.md)
+- [書面報告素材](docs/report-outline.md)

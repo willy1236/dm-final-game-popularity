@@ -8,9 +8,9 @@
 
 為模擬真實世界「用過去預測未來」並避免時間洩漏（Time Leakage），由 `scripts/05_evaluation/export_weka_arff.py` 產出獨立的訓練與測試集（對應 Holdout Method）：
 
-* **訓練集 (`results/weka_train.arff`)**：2016–2019 年發售遊戲，共 **620 筆**、75 個特徵。
+* **訓練集 (`results/weka/prediction/weka_train.arff`)**：2016–2019 年發售遊戲，共 **620 筆**、75 個特徵。
 * **緩衝期**：跳過 2020 年，避開跨年重疊與疫情異常波動。
-* **測試集 (`results/weka_test.arff`)**：2021–2023 年發售遊戲，共 **430 筆**（`no`: 384 筆、`yes`: 46 筆，長紅正例僅佔 **10.7%**，具明顯 Class Imbalance 問題）。
+* **測試集 (`results/weka/prediction/weka_test.arff`)**：2021–2023 年發售遊戲，共 **430 筆**（`no`: 384 筆、`yes`: 46 筆，長紅正例僅佔 **10.7%**，具明顯 Class Imbalance 問題）。
 * **防洩漏原則**：所有資料平衡與特徵篩選皆透過 Weka 的 `FilteredClassifier` 封裝，確保前處理**僅作用於訓練集**，測試集完全維持原始分布。
 
 ---

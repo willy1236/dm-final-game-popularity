@@ -1,0 +1,51 @@
+
+kMeans
+======
+
+Number of iterations: 14
+Within cluster sum of squared errors: 3167.0932502135324
+
+Initial starting points (k-means++):
+
+Cluster 0: 1,1,1,0,0,0,0,0,0,0,1.367426,1.632928,0.021919,0,0,0,0,0,0,0
+Cluster 1: 1,1,1,0,0,0,0,0,0,1,3.050207,1.941137,0.708651,0,0,0,0,0,0,0.485238
+Cluster 2: 0,0,0,0,1,1,1,0,0,0,0,0,0,0,0.322083,1.697601,0.177983,0,0,0
+
+Missing values globally replaced with mean/mode
+
+Final cluster centroids:
+                           Cluster#
+Attribute      Full Data          0          1          2
+                 (651.0)    (444.0)     (42.0)    (165.0)
+=========================================================
+listed_m0         0.9032     0.8851          1     0.9273
+listed_m1         0.9201     0.8941          1     0.9697
+listed_m2         0.5023     0.2793          1     0.9758
+listed_m3         0.3963     0.1554          1     0.8909
+listed_m4         0.3625     0.1329          1     0.8182
+listed_m5          0.318     0.1014          1     0.7273
+listed_m6         0.3072     0.1081          1     0.6667
+listed_m7          0.298     0.0878          1     0.6848
+listed_m8         0.3011     0.0968          1     0.6727
+listed_m9         0.2949     0.0923          1     0.6606
+strength_m0       1.9025     1.3772     4.2664     2.7145
+strength_m1       1.3765     0.7971     4.1645     2.2257
+strength_m2       0.6784     0.1337     3.7217     1.3695
+strength_m3       0.5171     0.0611     3.4606     0.9949
+strength_m4       0.4674     0.0575     3.2431     0.8638
+strength_m5       0.4172     0.0432     3.1373     0.7312
+strength_m6       0.3991     0.0516     3.0197      0.667
+strength_m7       0.4092     0.0625     3.1358     0.6481
+strength_m8       0.3902     0.0623     3.1295     0.5756
+strength_m9       0.3897     0.0672     3.0181     0.5883
+
+
+
+
+=== Clustering stats for training data ===
+
+Clustered Instances
+0      444 ( 68%)
+1       42 (  6%)
+2      165 ( 25%)
+

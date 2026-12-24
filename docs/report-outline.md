@@ -22,7 +22,7 @@
 - 圖表：`clustering/stability.png`
 - 重點數字：k = 3 時 10 個種子的平均 adjusted Rand index 0.93；分類樣本 1,138 款，訓練 620、不使用 130、測試 388。
 - 引用句：「標籤定義為發售後第 4–12 月至少 6 個月在前 200 名。」
-- 與提案的差異要寫明：提案列的工具是 Weka、R、Excel，實作用 Python；決策樹是 CART 不是 C4.5。
+- 與提案的差異要寫明：提案列的工具是 Weka、R、Excel，主要結果用 Python，另用 Weka 做[對照實驗](../results/weka/README.md)；Python 的決策樹是 CART，Weka 的 J48 是 C4.5。
 
 ### 方法對照表
 

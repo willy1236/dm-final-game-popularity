@@ -1,13 +1,14 @@
 ﻿from __future__ import annotations
 
 from pathlib import Path
+
 import numpy as np
 import pandas as pd
 
 GAMES_CSV = Path("data/processed/games.csv")
 PANEL_CSV = Path("data/processed/panel_monthly.csv")
-OUT_TRAIN = Path("results/weka_train.arff")
-OUT_TEST = Path("results/weka_test.arff")
+OUT_TRAIN = Path("results/weka/prediction/weka_train.arff")
+OUT_TEST = Path("results/weka/prediction/weka_test.arff")
 
 EARLY_COL = "early_top200"
 TARGET_COL = "persistent_top200"

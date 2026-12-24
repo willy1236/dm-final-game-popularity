@@ -3,8 +3,8 @@ import re
 from pathlib import Path
 
 import matplotlib.pyplot as plt
-from matplotlib import font_manager
 import pandas as pd
+from matplotlib import font_manager
 
 # 五個群別的總款數（用來計算各群基準率與 Lift）
 GROUP_COUNTS = {
@@ -165,7 +165,7 @@ def plot_scatter(df: pd.DataFrame, relation: str, out_png: Path):
             textcoords="offset points",
             fontsize=9,
             fontweight="bold",
-            bbox=dict(boxstyle="circle,pad=0.2", fc="white", ec="black", lw=0.8),
+            bbox={"boxstyle": "circle,pad=0.2", "fc": "white", "ec": "black", "lw": 0.8},
             zorder=6,
         )
         legend_lines.append(
@@ -185,7 +185,7 @@ def plot_scatter(df: pd.DataFrame, relation: str, out_png: Path):
         fontsize=8.5,
         va="bottom",
         ha="left",
-        bbox=dict(boxstyle="round,pad=0.4", fc="#f8f9fa", ec="#cccccc"),
+        bbox={"boxstyle": "round,pad=0.4", "fc": "#f8f9fa", "ec": "#cccccc"},
     )
     plt.tight_layout(rect=[0, 0.22, 1, 1])
     fig.savefig(out_png, dpi=180)
@@ -199,8 +199,8 @@ def main():
     parser.add_argument(
         "--out-dir",
         type=Path,
-        default=Path("results/rules"),
-        help="輸出圖表與 CSV 的資料夾（預設 results/rules）",
+        default=Path("results/weka/rules"),
+        help="輸出圖表與 CSV 的資料夾（預設 results/weka/rules）",
     )
     args = parser.parse_args()
 
